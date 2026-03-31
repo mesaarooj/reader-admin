@@ -1,0 +1,1 @@
+this is nextjs admin project
